@@ -1,0 +1,3 @@
+mode,files,threads,runs,avg_ms,min_ms
+sequential,100,1,5,5232.08,5154.22
+parallel,100,4,5,1397.04,1392.74

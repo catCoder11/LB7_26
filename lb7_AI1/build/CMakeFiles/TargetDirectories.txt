@@ -1,0 +1,3 @@
+/home/temp/lab7/build/CMakeFiles/main.dir
+/home/temp/lab7/build/CMakeFiles/edit_cache.dir
+/home/temp/lab7/build/CMakeFiles/rebuild_cache.dir
